@@ -1,6 +1,6 @@
 # [[Home]]  
 # [[Models]]
-## [Initializing](models/init.md)  
+## [[Initializing]]
 ## [[Groups]]  
 ## [[Fields]]
 ### Native Fields

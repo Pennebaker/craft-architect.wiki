@@ -4,7 +4,7 @@ Export models
 Update models with migrations
 
 ## Configuring the plugin
-[Initializing](models/init.md)  
+[[Initializing]]  
 [[Groups]]  
 [[Fields]]  
 [[Sections]]  
