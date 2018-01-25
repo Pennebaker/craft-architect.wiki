@@ -1,6 +1,6 @@
-### Fields
 The fields section is an array of Objects defining the field settings.
 
+## Native Fields
 [[Assets]]  
 [[Categories]]  
 [[Checkboxes]]  
@@ -20,7 +20,7 @@ The fields section is an array of Objects defining the field settings.
 [[Tags]]  
 [[Users]]  
 
-**Plugin Support**  
+## Plugin Support  
 Theoretically any field plugin can work with the Architect, assuming the correct syntax. Tested plugins are listed below.  
 
 * [[SuperTable]]  
