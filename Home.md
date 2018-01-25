@@ -1,3 +1,4 @@
+![The Architect](images/the-architect.png)
 ## Features
 Import models
 Export models
