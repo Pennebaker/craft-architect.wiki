@@ -1,8 +1,8 @@
 ![The Architect](images/the-architect.png)
 ## Features
-Import models
-Export models
-Update models with migrations
+Import models  
+Export models  
+Update models with migrations  
 
 ## Configuring the plugin
 [[Initializing]]  
