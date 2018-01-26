@@ -131,81 +131,52 @@ The `assetSources` object within the `userGroupPermissions` object accepts array
 |viewAssetSource|Exists|User can view this asset source.|
 
 ### Sections
-
-
----
-
----
-
----
-
----
-
----
-
----
-
-
-
-
-
+The `sections` object within the `userGroupPermissions` object accepts arrays, each being declared by the handle of the section you want to permit the user group to modify. There are two configurations below: one for channels and structures, and one for singles.
 
 ```
-{
-  "handle": "USERGROUP HANDLE",
-  "permissions": {
-    "general": [
-      "accessCp",
-      "accessCpWhenSystemIsOff",
-      "accessSiteWhenSystemIsOff",
-      "administrateUsers",
-      "assignUserPermissions",
-      "changeUserEmails",
-      "deleteUsers",
-      "editUsers",
-      "performUpdates",
-      "registerUsers"
-    ],
-    "globals": {
-      "GLOBAL HANDLE": [
-        "editGlobalSet"
-      ]
-    },
-    "assetSources": {
-      "SOURCE HANDLE": [
-        "createSubfoldersInAssetSource",
-        "removeFromAssetSource",
-        "uploadToAssetSource",
-        "viewAssetSource"
-      ]
-    },
-    "sections": {
-      "CHANNEL OR STRUCTURE - HANDLE": [
-        "createEntries",
-        "deleteEntries",
-        "deletePeerEntries",
-        "deletePeerEntryDrafts",
-        "editEntries",
-        "editPeerEntries",
-        "editPeerEntryDrafts",
-        "publishEntries",
-        "publishPeerEntries",
-        "publishPeerEntryDrafts"
-      ],
-      "SINGLES - HANDLE": [
-        "deletePeerEntryDrafts",
-        "editEntries",
-        "editPeerEntryDrafts",
-        "publishEntries",
-        "publishPeerEntryDrafts"
-      ],
-
-    },
-    "categories": {
-      "CATEGORY HANDLE": [
-        "editCategories"
-      ]
-    }
-  }
-}
+"channelOrStructureHandle": [
+  "createEntries",
+  "deleteEntries",
+  "deletePeerEntries",
+  "deletePeerEntryDrafts",
+  "editEntries",
+  "editPeerEntries",
+  "editPeerEntryDrafts",
+  "publishEntries",
+  "publishPeerEntries",
+  "publishPeerEntryDrafts"
+],
+"singlesHandle": [
+  "deletePeerEntryDrafts",
+  "editEntries",
+  "editPeerEntryDrafts",
+  "publishEntries",
+  "publishPeerEntryDrafts"
+],
 ```
+
+| Attribute | Accepts | Notes|
+| :-------- | :-----: | :--- |
+|createEntries|Exists|The user can create entries in this channel or structure.|
+|deleteEntries|Exists|The user can delete entries in this channel or structure.|
+|deletePeerEntries|Exists|The user can delete peer entries in this channel or structure.|
+|deletePeerEntryDrafts|Exists|The user can delete peer entry drafts in this section.|
+|editEntries|Exists|The user can edit entries in this section.|
+|editPeerEntries|Exists|The user can edit peer entries in this channel or structure.|
+|editPeerEntryDrafts|Exists|The user can edit peer entry drafts in this section.|
+|publishEntries|Exists|The user can publish entries in this section.|
+|publishPeerEntries|Exists|The user can publish peer entries in this channel or structure.|
+|publishPeerEntryDrafts|Exists|The user can publish peer entry drafts in this section.|
+
+### Categories
+The `categories` object within the `userGroupPermissions` object accepts arrays, each being declared by the handle of the global set you want to permit the user group to modify.
+
+```
+"yourHandle": [
+  "editCategories"
+]
+```
+
+| Attribute | Accepts | Notes|
+| :-------- | :-----: | :--- |
+|editCategories|Exists|The user group can edit this category.|
