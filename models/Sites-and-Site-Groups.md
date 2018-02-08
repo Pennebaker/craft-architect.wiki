@@ -1,7 +1,7 @@
 ## Site Groups Model
-Like field groups, site groups are used to organize different sites into logical groups that make sense for the website. These should be listed before the `sites` object.
+Like field groups, Site Groups are used to organize different Sites into logical groups that make sense for the website. These should be listed before the `sites` object.
 
-The `siteGroups` object accepts an array of the **Name** of the site groups you want to create.
+The `siteGroups` object accepts an array of the **Name** of the Site Groups you want to create.
 
 ```
 "siteGroups": [
@@ -12,10 +12,10 @@ The `siteGroups` object accepts an array of the **Name** of the site groups you 
 
 | Attribute | Accepts | Notes|
 | :-------- | :-----: | :--- |
-|{Array of site group names}|Exists|This site group will be created.|
+|{Array of Site Group names}|Exists|This Site Group will be created.|
 
 ## Sites Model
-Each Sites object will create a site within the multi-site configuration.
+Each Sites object will create a Site within the multi-site configuration.
 
 ```
 "sites": [
@@ -38,4 +38,4 @@ Each Sites object will create a site within the multi-site configuration.
 |handle|String|The handle of this Site. Usually the camelCased version of the name, but not required.|
 |primary|Boolean|Is this the primary Site for this Craft install?|
 |hasUrls|Boolean|Does this Site have it's own urls?|
-|baseUrl|String|This is the base url that allows the system to invoke this site. Prepend `@web/` to use the system baseUrl in front of the site baseUrl.|
+|baseUrl|String|This is the base url that allows the system to invoke this Site. Prepend `@web/` to use the system baseUrl in front of the Site baseUrl.|
