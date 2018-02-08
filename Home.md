@@ -6,6 +6,7 @@ Update models with migrations
 
 ## Configuring the plugin
 [[Initializing]]  
+[Sites and Site Groups](Sites)  
 [[Groups]]  
 [[Fields]]  
 [[Sections]]  
