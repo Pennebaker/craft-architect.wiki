@@ -7,12 +7,11 @@ Update models with migrations
 ## Configuring the plugin
 [[Initializing]]  
 [Sites and Site Groups](Sites-and-Site-Groups)  
+[Asset Volumes and Transforms](Volumes-and-Transforms)
 [[Groups]]  
 [[Fields]]  
 [[Sections]]  
-[[Entry Types]]  
-[[Asset Sources]]  
-[[Transforms]]  
+[[Entry Types]]   
 [[Globals]]  
 [Users and User Groups](Users-and-Groups)
 
