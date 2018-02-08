@@ -5,7 +5,7 @@ The `siteGroups` object accepts an array of the **Name** of the site groups you 
 
 ```
 "siteGroups": [
-    "languages"
+    ""
   ],
 ```
 
@@ -20,13 +20,13 @@ Each Sites object will create a site within the multi-site configuration.
 ```
 "sites": [
   {
-    "group": "languages",
-    "name": "French",
-    "handle": "french",
-    "language": "fr",
+    "group": "",
+    "name": "",
+    "handle": "",
+    "language": "",
     "primary": false,
     "hasUrls": true,
-    "baseUrl": "@web/fr"
+    "baseUrl": "@web/"
   }
 ]
 ```
