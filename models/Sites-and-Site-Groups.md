@@ -35,7 +35,7 @@ Each Sites object will create a site within the multi-site configuration.
 | :-------- | :-----: | :--- |
 |group|String|This Site Group that this Site will belong to.|
 |name|String|The name of this Site.|
-|handle|String|The camelCased handle of this Site. Usually the camelCased version of the name, but not required.|
+|handle|String|The handle of this Site. Usually the camelCased version of the name, but not required.|
 |primary|Boolean|Is this the primary Site for this Craft install?|
 |hasUrls|Boolean|Does this Site have it's own urls?|
 |baseUrl|String|This is the base url that allows the system to invoke this site. Prepend `@web/` to use the system baseUrl in front of the site baseUrl.|
