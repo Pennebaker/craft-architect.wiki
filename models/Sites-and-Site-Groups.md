@@ -1,5 +1,3 @@
-# Sites And Site Groups
-
 ## Site Groups Model
 Like field groups, site groups are used to organize different sites into logical groups that make sense for the website. These should be listed before the `sites` object.
 
