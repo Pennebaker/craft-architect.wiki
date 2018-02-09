@@ -1,8 +1,8 @@
 ## [[Home]]  
 ## [[Models]]
 ### [Initializing](Initializing-a-Model)  
-### [Sites and Site Groups](Sites-and-Site-Groups)
-### [Asset Volumes and Transforms](Volumes-and-Transforms)
+### [Sites and Site Groups](Sites-and-Site-Groups)  
+### [Asset Volumes and Transforms](Volumes-and-Transforms)  
 ### [[Groups]]  
 ### [[Fields]]
 #### Native Fields
