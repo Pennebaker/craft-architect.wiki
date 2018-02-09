@@ -38,7 +38,7 @@ The Sections object is an array of Section objects.
 |type|String|For Singles, use *single*|
 |enableVersioning|Boolean|Does this section save versions?|
 |hasUrls|Boolean|Does this section have public urls?|
-|uriFormat|String|The format of the urls. If you use variables in this string, make sure you escape with `\`. If this single is the homepage, use `__home__`.|
+|uriFormat|String|The format of the urls. If this single is the homepage, use `__home__`.|
 |template|String|The path to the template file this Section will use. This is scoped to the main templates directory, so paths should be relative to that directory.|
 
 Note the repeated `siteSettings` attributes for each Site. Without the ID, the Section will be mapped to the primary site. You can specify and add this Section to multiple sites by repeating the object within the `siteSettings` array and adding a `siteId` attribute with the handle of the appropriate Site.
@@ -78,7 +78,7 @@ Note the repeated `siteSettings` attributes for each Site. Without the ID, the S
 |enableVersioning|Boolean|Does this section save versions?|
 |maxLevels|Number|**For Structures only**. Note the number of levels this Structure should be limited to.|
 |hasUrls|Boolean|Does this section have public urls?|
-|uriFormat|String|The format of the urls. If you use variables in this string, make sure you escape with `\`|
+|uriFormat|String|The format of the urls.|
 |template|String|The path to the template file this Section will use. This is scoped to the main templates directory, so paths should be relative to that directory.|
 |enabledByDefault|Boolean|Are the entries added to this Section enabled by default?|
 
