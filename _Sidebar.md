@@ -26,5 +26,5 @@
 * [[Users]]  
 
 ### [Sections and EntryTypes](Sections-and-EntryTypes)  
-### [[Globals]]
+### [Global Sets](Global-Sets)  
 ### [[Users and User Groups]]
