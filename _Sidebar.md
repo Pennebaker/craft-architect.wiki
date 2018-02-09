@@ -25,15 +25,6 @@
 * [[Tags]]  
 * [[Users]]  
 
-#### Plugin Support  
-* [[SuperTable]]  
-* [[FieldNotes]]  
-* [[Neo]]  
-* [[FruitLinkIt]]  
-* [[Reasons]]  
-* [[Relabel]]  
-* [[SEOMatic]]
-
 ### [Sections and EntryTypes](Sections-and-EntryTypes)  
 ### [[Globals]]
 ### [[Users and User Groups]]
