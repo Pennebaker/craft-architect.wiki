@@ -34,7 +34,6 @@
 * [[Relabel]]  
 * [[SEOMatic]]
 
-### [[Sections]]
-### [[Entry Types]]
+### [Sections and EntryTypes](Sections-and-EntryTypes)  
 ### [[Globals]]
-### [Users and User Groups](Users-and-Groups)
+### [[Users and User Groups]]

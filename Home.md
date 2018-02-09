@@ -10,10 +10,9 @@ Update models with migrations
 [Asset Volumes and Transforms](Volumes-and-Transforms)
 [[Groups]]  
 [[Fields]]  
-[[Sections]]  
-[[Entry Types]]   
+[Sections and EntryTypes](Sections-and-EntryTypes)  
 [[Globals]]  
-[Users and User Groups](Users-and-Groups)
+[[Users and User Groups]]
 
 ## Model Library
 [[Block Examples]]

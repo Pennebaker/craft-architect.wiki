@@ -1,3 +1,4 @@
 1. [Initializing a model](Initializing)
-1. [Modeling field groups](Groups.md)
-1. [Creating Users and User Groups](Users-and-Groups)
+1. [Creating Sites and Site Groups](Sites-and-Site-Groups)
+1. [Adding Asset Volumes and Transforms](Volumes-and-Transforms)
+1. [Creating Sections and EntryTypes](Sections-and-EntryTypes)
