@@ -5,7 +5,7 @@ The `siteGroups` object accepts an array of the **Name** of the Site Groups you 
 
 ```
 "siteGroups": [
-    ""
+
   ],
 ```
 
