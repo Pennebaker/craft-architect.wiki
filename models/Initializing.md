@@ -3,7 +3,22 @@ Craft's many features require the Architect to have a very specific order of ope
 
 ```
 {
-  "groups": [
+  "siteGroups": [
+
+  ],
+  "sites": [
+
+  ],
+  "fieldGroups": [
+
+  ],
+  "volumes": [
+
+  ],
+  "tagGroups": [
+
+  ],
+  "categoryGroups": [
 
   ],
   "sections": [
@@ -15,22 +30,7 @@ Craft's many features require the Architect to have a very specific order of ope
   "entryTypes": [
 
   ],
-  "sources": [
-
-  ],
-  "globals": [
-
-  ],
-  "categories": [
-
-  ],
-  "users": [
-
-  ],
-  "userGroups": [
-
-  ],
-  "userGroupPermissions": [
+  "globalSets": [
 
   ]
 }
