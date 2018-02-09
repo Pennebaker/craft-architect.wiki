@@ -1,7 +1,7 @@
 ## Sections
 Craft has three native entryTypes: Singles, Channels, and Structures. The Architect considers Channel and Structures to be the same thing, since conceptually Structures are just hierarchical channels.
 
-The Sections object is an array of Section objects.
+The `sections` object is an array of Section objects.
 ```
 "sections": [
 
@@ -86,6 +86,13 @@ Note the repeated `siteSettings` attributes for each Site. Without the ID, the S
 
 
 ## EntryTypes
+The `entryTypes` object is an array of EntryType objects.
+```
+"entryTypes": [
+
+]
+```
+
 
 ### Singles
 ```
