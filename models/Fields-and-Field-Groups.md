@@ -12,3 +12,63 @@ The `fieldGroups` object accepts an array of the **Name** of the Field Groups yo
 | Attribute | Accepts | Notes|
 | :-------- | :-----: | :--- |
 |{Array of Field Group names}|Exists|This Field Group will be created.|
+
+## Fields
+
+### Asset Fields
+```
+{
+  "group": "",
+  "name": "",
+  "handle": "",
+  "instructions": "",
+  "required": ,
+  "type": "craft\\fields\\Assets",
+  "useSingleFolder": false,
+  "sources": [
+
+  ],
+  "defaultUploadLocationSource": "",
+  "defaultUploadLocationSubpath": "",
+  "singleUploadLocationSource": "",
+  "singleUploadLocationSubpath": "",
+  "restrictFiles": ,
+  "allowedKinds": [
+
+  ],
+  "limit": #,
+  "viewMode": "large or list",
+  "selectionLabel": ""
+}
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+Access
+Audio
+Compressed
+Excel
+Flash
+HTML
+Illustrator
+Image
+JavaScript
+JSON
+PDF
+Photoshop
+PHP
+PowerPoint
+Text
+Video
+Word
+XML
