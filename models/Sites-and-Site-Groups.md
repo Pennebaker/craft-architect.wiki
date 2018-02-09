@@ -1,4 +1,4 @@
-## Site Groups Model
+## Site Groups
 Like field groups, Site Groups are used to organize different Sites into logical groups that make sense for the website. These should be listed before the `sites` object.
 
 The `siteGroups` object accepts an array of the **Name** of the Site Groups you want to create.
@@ -14,7 +14,7 @@ The `siteGroups` object accepts an array of the **Name** of the Site Groups you 
 | :-------- | :-----: | :--- |
 |{Array of Site Group names}|Exists|This Site Group will be created.|
 
-## Sites Model
+## Sites
 Each Sites object will create a Site within the multi-site configuration.
 
 ```

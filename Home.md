@@ -5,7 +5,7 @@ Export models
 Update models with migrations  
 
 ## Configuring the plugin
-[[Initializing]]  
+[Initializing a Model](Initializing-a-Model)  
 [Sites and Site Groups](Sites-and-Site-Groups)  
 [Asset Volumes and Transforms](Volumes-and-Transforms)
 [[Groups]]  
